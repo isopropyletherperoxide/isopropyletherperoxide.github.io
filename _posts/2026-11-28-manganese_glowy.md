@@ -12,7 +12,7 @@ Back in September we put up a pretty large (by our standards, please don't laugh
 
 This is a Trichloromanganate that exhibits both fluorescent (phosphorescent, really, but we will refer to it as a fluorescence from now on) and solvatochromic properties, as described by Xiao et al[^1]
 
-<img src="/assets/images/2026_manganese/manganese_thumb.png"><br>
+<img src="/assets/images/2026_manganese/manganese_thumb.webp"><br>
 
 This compound is interesting in a few different ways, namely that it is initially fluorescent without the addition of any sort of organic ligand or rare earth metal, and that it exhibits an interesting form of inorganic solvatochromism which you seldom encounter in chemistry. 
 
@@ -30,18 +30,18 @@ The complex was synthesized by dissolving 1.65 grams of Cesium Carbonate (as a s
 
 The resulting product is pinkish-orangish solid that is intensely hygroscopic and fluoresces orange under 365 nm excitation. 
 
-<img src="/assets/images/2026_manganese/mn_pink_orange.jpg"><br>
+<img src="/assets/images/2026_manganese/mn_pink_orange.webp"><br>
 
 ### Solvatochromism
 Now that our fluorescent solid is ready, let's look at its allegedly reversible solvatochromic properties.
 
 The solid is added to a vial and is then drowned in a few mls of dimethylformamide (DMF). With some time the fluorescent color changes from our orange to a ghastly green, and then the solid slowly discolors. 
 
-<img src="/assets/images/2026_manganese/manganese_green.jpg"><br>
+<img src="/assets/images/2026_manganese/manganese_green.webp"><br>
 
 Taking a picture of this complex was quite a non-trivial task, as glass tends to block and reflect a bunch of the UV right back into the lens, making our picture overexposed to all hell. This is a task befit a quartz cuvette but we don't have one. Donations for quartz glassware & other similar things are very welcome at our <a href="https://ko-fi.com/aryl">ko-fi</a>. 
 
-There are some caveats though. Getting the bulk solid to fluoresce the green colour ended up being a non-trivial task and the paper was vague enough about it that we have no idea what we even did wrong. An educated guess is that maybe DMF is too aggressive of a solvent compared to the dimethylacetamide (DMAC) employed in the paper. (they mentioned that it works for both!). Another hypothesis we have is that crystal quality also plays a major role in this, as during some of the attempts only a small fraction of the solid had a bright green fluorescence while the bulk of it displayed no optical properties of note. Reversion to the orange fluorescence was seen in one of the runs but also could not be consistently replicated. 
+There are some caveats though. Getting the bulk solid to fluoresce the green colour ended up being a non-trivial task and the paper was vague enough about it that we have no idea what we even did wrong. An educated guess is that maybe DMF is too aggressive of a solvent compared to the dimethylacetamide (DMAc) employed in the paper. (they mentioned that it works for both!). Another hypothesis we have is that crystal quality also plays a major role in this, as during some of the attempts only a small fraction of the solid had a bright green fluorescence while the bulk of it displayed no optical properties of note. Reversion to the orange fluorescence was seen in one of the runs but also could not be consistently replicated. 
 
 An attempt at replicating the "indicator paper" prepared in the article was also made but the language was vague enough and all we got in the end is the same crystal structure ruin that we got in our previous attempts. 
 
@@ -96,7 +96,7 @@ Original Diagram: by Wikipedia user TungstenEinsteinium, CC-BY-SA 4.0, edits mad
 Because we're dealing with emission and not absorption this time, we are actually going down from an excited state to a ground state. The transition we care about is the spin-forbidden 4T1(G) -> 6A1 (the flat baseline) transition, marked in the color red on the diagram. The 4T1(G) line droops down as we go from low field strength to high field strength, shrinking the gap between the excited state and the ground state, decreasing the energy of the transition and increasing the wavelength (redshifting from green to orange).
 
 ### Conclusions
-With the exception of the inconsistencies in this paper, this topic was quite fun to pursue! We might write more about this in the future. As always, donations are welcome at our ko-fi. aryl.org is Viewer Supported Public Access edutainment and its continuation would not be possible without our Dear Benefactors. To Serve You is Our Greatest Pleasure.
+With the exception of the inconsistencies in this paper, this topic was quite fun to pursue! We might write more about this in the future. As always, donations are welcome at <a href="https://ko-fi.com/aryl">our ko-fi</a>. aryl.org is Viewer Supported Public Access edutainment and its continuation would not be possible without our Dear Benefactors. To Serve You is Our Greatest Pleasure.
 
 ### Footnotes 
 [^1]: Xiao, H.; Dang, P.; Yun, X.; Li, G.; Wei, Y.; Wei, Y.; Xiao, X.; Zhao, Y.; Molokeev, M. S.; Cheng, Z.; Lin, J. Solvatochromic Photoluminescent Effects in All‐Inorganic Manganese(II)‐Based Perovskites by Highly Selective Solvent‐Induced Crystal‐to‐Crystal Phase Transformations. Angew Chem Int Ed 2020, 60 (7), 3699–3707. https://doi.org/10.1002/anie.202012383
