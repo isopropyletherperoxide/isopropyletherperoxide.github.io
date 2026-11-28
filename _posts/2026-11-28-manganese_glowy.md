@@ -28,14 +28,14 @@ However! There are ways of getting around this, so let's make a fluorescent mang
 ### Experimental Section 
 The complex was synthesized by dissolving 1.65 grams of Cesium Carbonate (as a standin for CsCl) and 1.98 grams of manganese chloride tetrahydrate in concentrated hydrochloric acid (~50 ml), evaporating down half of the solution and then letting it cool down. For such a simple reaction there are a few caveats, like the fact that if you don't use enough solvent your product will precipitate out as a fine powder that is a pain to redissolve. We suggest preparing dilute-ish solutions of the precursor in HCl, preheating them and mixing them under strong magnetic stirring.
 
-The resulting product has the formula of CsMnCl3 * 2H2O & it is a pale-orangish pink intensely hygroscopic solid that fluoresces orange under 365 nm excitation.
+The resulting product has the formula of CsMnCl3 * 2H2O & it is a pale-orangish pink intensely hygroscopic solid that fluoresces slightly orangeish-pink under 365 nm excitation.
 
 <img src="/assets/images/2026_manganese/mn_pink_orange.webp"><br>
 
 ### Solvatochromism
 Now that our fluorescent solid is ready, let's look at its allegedly reversible solvatochromic properties.
 
-The solid is added to a vial and is then drowned in a few mls of dimethylformamide (DMF). With some time the fluorescent color changes from our orange to a ghastly green, and then the solid slowly discolors. 
+The solid is added to a vial and is then drowned in a few mls of dimethylformamide (DMF). With some time the emission color changes from the orange-pink to a ghastly green, and then the solid slowly discolors. 
 
 <img src="/assets/images/2026_manganese/manganese_green.webp"><br>
 
@@ -68,7 +68,7 @@ Source: <a href="https://en.wikipedia.org/wiki/Tanabe%E2%80%93Sugano_diagram">Ta
 
 A Tanabe-Sugano diagram resembles a pile of broken spaghetti and tells us about various electronic transitions which can happen in a metal ion, relating them to the UV-Vis spectra of the compound. 
 
-The X axis in such a diagram is the ligand field splitting parameter (also known as 10Dq or Δoct if in an octahedral field), which is decided by ligand strength, divided by the Racah Parameter **B**; the leftmost parts, demarked by the letters on the diagram correspond to the energy in a free ion with no ligands attached. The y axis stands for energy relative to the ground state, also divided by the B parameter. The Racah parameters are a set of constants used to explain electron repulsion in a many-electron atom. Telling a mathematician friend of ours about this usually empirically derived constant elicited a very strong disgust response. Every line on the diagram corresponds to a state described by an electron term, and a point on this line is considered to be the energy of transition from the ground state to the term at hand, with the LFSP taken into account.
+The X axis in such a diagram is the ligand field splitting parameter (LFSP, also known as 10Dq or Δoct if in an octahedral field), which is decided by ligand strength, divided by the Racah Parameter **B**; the leftmost parts, demarked by the letters on the diagram correspond to the energy in a free ion with no ligands attached. The y axis stands for energy relative to the ground state, also divided by the B parameter. The Racah parameters are a set of constants used to explain electron repulsion in a many-electron atom. Telling a mathematician friend of ours about this **usually** empirically derived constant elicited a very strong disgust response. Every line on the diagram corresponds to a state described by an electron term, and a point on this line is considered to be the energy of transition from the ground state to the term at hand, with the LFSP taken into account.
 
 Some ions, like for example, Manganese (II), can undergo a high spin to low spin transition under the influence of a strong enough ligand, and this is signified by a big vertical line drawn on the diagram. Such a transition is marked by the change of the ground state and a sudden break in our lines. 
 
