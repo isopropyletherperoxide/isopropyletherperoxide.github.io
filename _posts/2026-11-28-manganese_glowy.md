@@ -26,9 +26,9 @@ In contrast, Manganese is a droll transition metal with rather exposed and vulne
 However! There are ways of getting around this, so let's make a fluorescent manganese complex of our own and then look at some of the Theoretical Underpinnings of Similar Materials.
 
 ### Experimental Section 
-The complex was synthesized by dissolving 1.65 grams of Cesium Carbonate (as a standin for CsCl) and 1.98 grams of manganese chloride tetrahydrate in concentrated hydrochloric acid (~50 ml), evaporating down half of the solution and then letting it cool down. For such a simple reaction there are a few caveats, like the fact that if you dont use enough solvent your product will precipitate out as a fine powder that is a pain to redissolve. We suggest preparing dilute-ish solutions of the precursor in HCl, preheating them and mixing them under strong magnetic stirring.
+The complex was synthesized by dissolving 1.65 grams of Cesium Carbonate (as a standin for CsCl) and 1.98 grams of manganese chloride tetrahydrate in concentrated hydrochloric acid (~50 ml), evaporating down half of the solution and then letting it cool down. For such a simple reaction there are a few caveats, like the fact that if you don't use enough solvent your product will precipitate out as a fine powder that is a pain to redissolve. We suggest preparing dilute-ish solutions of the precursor in HCl, preheating them and mixing them under strong magnetic stirring.
 
-The resulting product is pinkish-orangish solid that is intensely hygroscopic and fluoresces orange under 365 nm excitation. 
+The resulting product has the formula of CsMnCl3 * 2H2O & it is a pale-orangish pink intensely hygroscopic solid that fluoresces orange under 365 nm excitation.
 
 <img src="/assets/images/2026_manganese/mn_pink_orange.webp"><br>
 
@@ -68,7 +68,7 @@ Source: <a href="https://en.wikipedia.org/wiki/Tanabe%E2%80%93Sugano_diagram">Ta
 
 A Tanabe-Sugano diagram resembles a pile of broken spaghetti and tells us about various electronic transitions which can happen in a metal ion, relating them to the UV-Vis spectra of the compound. 
 
-The X axis in such a diagram is the ligand field splitting parameter (also known as Dq or Δoct if in an octrahedral field), which is decided by ligand strength, divided by the Racah Parameter **B**; the leftmost parts, demarked by the letters on the diagram correspond to the energy in a free ion with no ligands attached. The y axis stands for energy relative to the ground state, also divided by the B parameter. The Racah parameters are a set of constants used to explain electron repulsion in a many-electron atom. Telling a mathematician friend of ours about this usually empirically derived constant elicited a very strong disgust response. Every line on the diagram corresponds to a state described by an electron term, and a point on this line is considered to be the energy of transition from the ground state to the term at hand, with the LFSP taken into account.
+The X axis in such a diagram is the ligand field splitting parameter (also known as 10Dq or Δoct if in an octahedral field), which is decided by ligand strength, divided by the Racah Parameter **B**; the leftmost parts, demarked by the letters on the diagram correspond to the energy in a free ion with no ligands attached. The y axis stands for energy relative to the ground state, also divided by the B parameter. The Racah parameters are a set of constants used to explain electron repulsion in a many-electron atom. Telling a mathematician friend of ours about this usually empirically derived constant elicited a very strong disgust response. Every line on the diagram corresponds to a state described by an electron term, and a point on this line is considered to be the energy of transition from the ground state to the term at hand, with the LFSP taken into account.
 
 Some ions, like for example, Manganese (II), can undergo a high spin to low spin transition under the influence of a strong enough ligand, and this is signified by a big vertical line drawn on the diagram. Such a change is marked by the change in ground state and a sudden break in our lines. 
 
@@ -102,8 +102,7 @@ With the exception of the inconsistencies in this paper, this topic was quite fu
 [^1]: Xiao, H.; Dang, P.; Yun, X.; Li, G.; Wei, Y.; Wei, Y.; Xiao, X.; Zhao, Y.; Molokeev, M. S.; Cheng, Z.; Lin, J. Solvatochromic Photoluminescent Effects in All‐Inorganic Manganese(II)‐Based Perovskites by Highly Selective Solvent‐Induced Crystal‐to‐Crystal Phase Transformations. Angew Chem Int Ed 2020, 60 (7), 3699–3707. https://doi.org/10.1002/anie.202012383
 [^2]: <a href="https://cominsitu.wordpress.com/wp-content/uploads/2021/02/the-accursed-share-volume-1-consumption-by-georges-bataille-robert-hurley-z-lib.org_.pdf">https://cominsitu.wordpress.com/wp-content/uploads/2021/02/the-accursed-share-volume-1-consumption-by-georges-bataille-robert-hurley-z-lib.org_.pdf</a>
 [^3]: <a href="https://aryl.org/2026/09/29/halometallate_abyss.html">Cesium Chlorometallates Near the Perovskite Abyss, aryl.org, 2026</a>
-[^4]: Li, C.; Bai, X.; Guo, Y.; Zou, B. Tunable Emission Properties of Manganese Chloride
-Small Single Crystals by Pyridine Incorporation. ACS Omega 2019, 4 (5), 8039–8045. https://doi.org/10.1021/acsomega.8b03661 
+[^4]: Li, C.; Bai, X.; Guo, Y.; Zou, B. Tunable Emission Properties of Manganese Chloride Small Single Crystals by Pyridine Incorporation. ACS Omega 2019, 4 (5), 8039–8045. https://doi.org/10.1021/acsomega.8b03661 
 [^5]: double entendre, ha
 [^6]: Morad, V.; Cherniukh, I.; Pöttschacher, L.; Shynkarenko, Y.; Yakunin, S.; Kovalenko, M. V. Manganese(II) in Tetrahedral Halide Environment: Factors Governing Bright Green Luminescence. Chemistry of Materials 2019, 31 (24), 10161–10169. https://doi.org/10.1021/acs.chemmater.9b03782
 
