@@ -229,7 +229,7 @@ blockquote {
 @media (prefers-color-scheme: light) {
         blockquote{
   border-left: 2px solid #dfdfdf;
-  color: rgb(12 12 12);
+  color: black;
   background-color: #fffcf9;
 }
 }
