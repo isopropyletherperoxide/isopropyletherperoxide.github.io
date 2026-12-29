@@ -128,6 +128,7 @@ img {
         margin-top: 2px;
         margin-bottom: -5px;
         max-width: 95%;
+        width: round(down, 100%, 1px);
 }
 
 
@@ -206,15 +207,46 @@ a:visited {
         padding: 0px 0px 0px 10px;
 }
 
+blockquote {
+  margin: 20px 0;
+  margin-right: 0px;
+  margin-right: 0px;
+  margin-right: 35px;
+  padding: 10px;
+  padding-left: 10px;
+  padding-left: 10px;
+  padding-left: 18px;
+}
+
+@media (prefers-color-scheme: dark) {
+        blockquote{
+  border-left: 2px solid #4d4d4d;
+  background-color: #0d0d0d;
+  color: white;
+}
+}
+
+@media (prefers-color-scheme: light) {
+        blockquote{
+  border-left: 2px solid #dfdfdf;
+  color: rgb(12 12 12);
+  background-color: #fffcf9;
+}
+}
+
+.author { 
+        text-align: right;
+}
+
 ul {
   list-style: none;
   padding-left: 0;
 }
-li {
+li.toc-entry {
   position: relative;
   padding-left: 1.0em;
 }
-li::before {
+li.toc-entry::before {
   content: "•" !important;
   position: absolute;
   left: 0;
