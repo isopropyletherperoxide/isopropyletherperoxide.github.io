@@ -6,3 +6,6 @@ plugins:
 exclude: 
   - shell.nix
 timezone: Europe/Kyiv
+
+feed:
+  excerpt_only: true
